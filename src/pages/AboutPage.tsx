@@ -40,42 +40,42 @@ export function AboutPage({ currentPage, onNavigate }: AboutPageProps) {
     {
       name: 'Ademir Santos',
       role: 'Developer',
-      photo: '/baiseCorporateWebsite/assets/team/ademir.jpg',
+      photo: '/bAIseCorporateWebsite/src/assets/team/ademir.jpg',
       bio: 'Estudante e trabalhador com experiência em desenvolvimento full-stack.',
       color: '#0E9CD0'
     },
     {
       name: 'Alexandre Venâncio',
       role: 'Developer',
-      photo: '/baiseCorporateWebsite/assets/team/alexandre.jpg',
+      photo: '/bAIseCorporateWebsite/src/assets/team/alexandre.jpg',
       bio: 'Estudante e trabalhador com experiência em desenvolvimento full-stack.',
       color: '#0959A6'
     },
     {
       name: 'Bruno Oliveira',
       role: 'Developer',
-      photo: '/baiseCorporateWebsite/assets/team/bruno.jpg',
+      photo: '/bAIseCorporateWebsite/src/assets/team/bruno.jpg',
       bio: 'Estudante e trabalhador com experiência em desenvolvimento full-stack.',
       color: '#0A7CB6'
     },
     {
       name: 'David Fernandes',
       role: 'Developer',
-      photo: '/baiseCorporateWebsite/assets/team/david.jpg',
+      photo: '/bAIseCorporateWebsite/src/assets/team/davi.jpg',
       bio: 'Estudante e trabalhador com experiência em desenvolvimento full-stack.',
       color: '#094A78'
     },
     {
       name: 'Lucas Jardim',
       role: 'Developer',
-      photo: '/baiseCorporateWebsite/assets/team/lucas.jpg',
+      photo: '/bAIseCorporateWebsite/src/assets/team/lucas.jpg',
       bio: 'Estudante e trabalhador com experiência em desenvolvimento full-stack.',
       color: '#0E9CD0'
     },
     {
       name: 'Pedro Tomé',
       role: 'Developer',
-      photo: '/baiseCorporateWebsite/assets/team/pedro.jpg',
+      photo: '/bAIseCorporateWebsite/src/assets/team/pedro.jpg',
       bio: 'Estudante e trabalhador com experiência em desenvolvimento full-stack.',
       color: '#0A7CB6'
     }
