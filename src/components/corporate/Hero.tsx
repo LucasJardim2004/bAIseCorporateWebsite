@@ -1,9 +1,13 @@
-import { ArrowRight, Play } from 'lucide-react';
+import { ArrowRight, Play, X } from 'lucide-react';
+import { useState } from 'react';
 import { ImageWithFallback } from '../figma/ImageWithFallback';
 
 export function Hero() {
+  const [isVideoOpen, setIsVideoOpen] = useState(false);
+
   return (
-    <section className="relative overflow-hidden" style={{ backgroundColor: '#011F3D' }}>
+    <>
+      <section className="relative overflow-hidden" style={{ backgroundColor: '#011F3D' }}>
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute inset-0" style={{
@@ -33,10 +37,14 @@ export function Hero() {
                 Experimentar a Plataforma
                 <ArrowRight size={20} />
               </button>
-              
-              <button className="px-8 py-4 rounded-lg border-2 border-white text-white flex items-center justify-center gap-2 hover:bg-white hover:text-[#011F3D] transition-all">
+
+              <button
+                style={{ cursor: 'pointer' }}
+                onClick={() => setIsVideoOpen(true)}
+                className="px-8 py-4 rounded-lg border-2 border-white text-white flex items-center justify-center gap-2 hover:bg-white hover:text-[#011F3D] transition-all"
+              >
                 <Play size={20} />
-                Ver o Projeto
+                Apresentação
               </button>
             </div>
 
@@ -87,5 +95,32 @@ export function Hero() {
         </div>
       </div>
     </section>
+
+    {/* Video Popup Modal */}
+    {isVideoOpen && (
+      <div style={{ position: 'absolute', background: 'rgba(0, 0, 0, .5)' }} className="fixed inset-0 z-50 flex items-center justify-center p-4" onClick={() => setIsVideoOpen(false)}>
+        <div className="bg-black rounded-2xl overflow-hidden max-w-4xl w-full relative" onClick={(e) => e.stopPropagation()}>
+          {/* Close Button */}
+          <button
+            onClick={() => setIsVideoOpen(false)}
+            className="absolute top-4 right-4 z-10 p-2 bg-white/20 hover:bg-white/30 rounded-full transition-all"
+          >
+            <X size={24} className="text-white" />
+          </button>
+
+          {/* Video Container */}
+          <div className="relative w-full" style={{ paddingBottom: '56.25%' }}>
+            <iframe
+              className="absolute top-0 left-0 w-full h-full"
+              src="https://www.youtube.com/embed/4whBNK9QAAQ?autoplay=1"
+              title="baise - Projeto Académico"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+            />
+          </div>
+        </div>
+      </div>
+    )}
+    </>
   );
 }
