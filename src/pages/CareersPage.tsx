@@ -63,7 +63,7 @@ export function CareersPage({ currentPage, onNavigate }: CareersPageProps) {
                   Ajude-nos a Construir o Futuro da Educação
                 </h1>
                 <p className="text-xl text-gray-300 mb-8">
-                  Procuramos testers voluntários para nos ajudarem a melhorar a plataforma. Seja parte \n                  desta jornada e contribua para revolucionar a gestão académica em Portugal.
+                  Procuramos testers voluntários para nos ajudarem a melhorar a plataforma. Seja parte                  desta jornada e contribua para revolucionar a gestão académica em Portugal.
                 </p>
                 <button className="px-8 py-4 rounded-lg text-white flex items-center gap-2 transition-all hover:shadow-xl" style={{ backgroundColor: '#0E9CD0' }}>
                   Ver Vagas Abertas

@@ -65,7 +65,7 @@ export function Testimonials() {
             O Que Dizem os Nossos Early Adopters
           </h2>
           <p className="text-xl text-gray-600 dark:text-gray-400">
-            Feedback real de quem já testou a plataforma e acredita na nossa visão de revolucionar \n            a gestão académica em Portugal.
+            Feedback real de quem já testou a plataforma e acredita na nossa visão de revolucionar            a gestão académica em Portugal.
           </p>
         </div>
 
