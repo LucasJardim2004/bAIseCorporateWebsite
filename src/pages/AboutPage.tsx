@@ -11,25 +11,19 @@ interface AboutPageProps {
 export function AboutPage({ currentPage, onNavigate }: AboutPageProps) {
   const timeline = [
     {
-      year: 'Jan 2025',
+      year: 'Set 2025',
       title: 'Início do Projeto',
       description: 'Um grupo de 6 estudantes de Informática e Gestão de Empresas decide transformar uma frustração comum num projeto académico ambicioso.',
       color: '#0E9CD0'
     },
     {
-      year: 'Fev 2025',
+      year: 'Nov 2025',
       title: 'Desenvolvimento',
       description: 'Primeiras versões da plataforma. Testes internos e validação do conceito com colegas e docentes.',
       color: '#0A7CB6'
     },
     {
-      year: 'Mar 2025',
-      title: 'Fase Beta',
-      description: 'Lançamento de testes beta com early adopters. Recolha de feedback e iteração rápida.',
-      color: '#094A78'
-    },
-    {
-      year: 'Jun 2025',
+      year: 'Jun 2026',
       title: 'Apresentação Académica',
       description: 'Apresentação do projeto na faculdade. Validação técnica e reconhecimento do potencial.',
       color: '#0959A6'
@@ -44,45 +38,45 @@ export function AboutPage({ currentPage, onNavigate }: AboutPageProps) {
 
   const team = [
     {
-      name: 'Miguel Rodrigues',
-      role: 'Developer • Informática',
-      photo: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400',
+      name: 'Ademir Santos',
+      role: 'Developer',
+      photo: '/baiseCorporateWebsite/assets/team/ademir.jpg',
       bio: 'Estudante e trabalhador com experiência em desenvolvimento full-stack.',
       color: '#0E9CD0'
     },
     {
-      name: 'Sofia Martins',
-      role: 'Developer • Gestão de Empresas',
-      photo: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400',
-      bio: 'Combina gestão e tecnologia, especializada em React e estratégia de produto.',
-      color: '#0A7CB6'
-    },
-    {
-      name: 'Ricardo Santos',
-      role: 'Developer • Informática',
-      photo: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400',
-      bio: 'Trabalhador na área tech, focado em UX/UI e desenvolvimento frontend.',
-      color: '#094A78'
-    },
-    {
-      name: 'Ana Costa',
-      role: 'Developer • Gestão de Empresas',
-      photo: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400',
-      bio: 'Experiência profissional em gestão de projetos e desenvolvimento.',
+      name: 'Alexandre Venâncio',
+      role: 'Developer',
+      photo: '/baiseCorporateWebsite/assets/team/alexandre.jpg',
+      bio: 'Estudante e trabalhador com experiência em desenvolvimento full-stack.',
       color: '#0959A6'
     },
     {
-      name: 'João Ferreira',
-      role: 'Developer • Informática',
-      photo: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400',
-      bio: 'Trabalhador na área de sistemas, especialista em backend e infraestrutura.',
+      name: 'Bruno Oliveira',
+      role: 'Developer',
+      photo: '/baiseCorporateWebsite/assets/team/bruno.jpg',
+      bio: 'Estudante e trabalhador com experiência em desenvolvimento full-stack.',
+      color: '#0A7CB6'
+    },
+    {
+      name: 'David Fernandes',
+      role: 'Developer',
+      photo: '/baiseCorporateWebsite/assets/team/david.jpg',
+      bio: 'Estudante e trabalhador com experiência em desenvolvimento full-stack.',
+      color: '#094A78'
+    },
+    {
+      name: 'Lucas Jardim',
+      role: 'Developer',
+      photo: '/baiseCorporateWebsite/assets/team/lucas.jpg',
+      bio: 'Estudante e trabalhador com experiência em desenvolvimento full-stack.',
       color: '#0E9CD0'
     },
     {
-      name: 'Mariana Silva',
-      role: 'Developer • Gestão de Empresas',
-      photo: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400',
-      bio: 'Background em marketing digital e desenvolvimento web.',
+      name: 'Pedro Tomé',
+      role: 'Developer',
+      photo: '/baiseCorporateWebsite/assets/team/pedro.jpg',
+      bio: 'Estudante e trabalhador com experiência em desenvolvimento full-stack.',
       color: '#0A7CB6'
     }
   ];
