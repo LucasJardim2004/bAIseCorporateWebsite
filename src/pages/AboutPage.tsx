@@ -156,7 +156,7 @@ export function AboutPage({ currentPage, onNavigate }: AboutPageProps) {
                 Um Projeto Académico com Visão de Futuro
               </h1>
               <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-                Desenvolvido por estudantes, para estudantes. A nossa missão é estar em todas as \n                faculdades portuguesas até 2030, transformando a gestão académica para sempre.
+                Desenvolvido por estudantes, para estudantes. A nossa missão é estar em todas as                 faculdades portuguesas até 2030, transformando a gestão académica para sempre.
               </p>
             </div>
           </div>
@@ -191,19 +191,28 @@ export function AboutPage({ currentPage, onNavigate }: AboutPageProps) {
               
               <div className="prose prose-lg max-w-none">
                 <p className="text-xl text-gray-600 dark:text-gray-400 mb-6">
-                  A baise começou em 2025 como um projeto académico de Informática e Gestão de Empresas. \n                  Seis estudantes-trabalhadores, com experiência no mercado, cansados de perder prazos, de \n                  procurar informações em mil sítios diferentes, e de ver docentes a passar horas em tarefas \n                  administrativas, decidiram fazer algo diferente.
+                  A baise começou em 2025 como um projeto académico de Informática e Gestão de Empresas.
+                  Seis estudantes-trabalhadores, com experiência no mercado, cansados de perder prazos, de
+                  procurar informações em mil sítios diferentes, e de ver docentes a passar horas em tarefas
+                  administrativas, decidiram fazer algo diferente.
                 </p>
                 
                 <p className="text-xl text-gray-600 dark:text-gray-400 mb-6">
-                  Este não é apenas mais um trabalho da faculdade. É a nossa resposta a um problema \n                  real que afeta milhares de estudantes e docentes em Portugal todos os dias. \n                  Sistemas fragmentados, informação espalhada, stress desnecessário – queríamos mudar isto.
+                  Este não é apenas mais um trabalho da faculdade. É a nossa resposta a um problema
+                  real que afeta milhares de estudantes e docentes em Portugal todos os dias.
+                  Sistemas fragmentados, informação espalhada, stress desnecessário - queríamos mudar isto.
                 </p>
 
                 <p className="text-xl text-gray-600 dark:text-gray-400 mb-6">
-                  Transformámos a nossa frustração numa visão ambiciosa: criar a plataforma de gestão \n                  académica que todos nós gostaríamos de ter desde o primeiro dia de universidade. \n                  Algo simples, intuitivo e que realmente funciona.
+                  Transformámos a nossa frustração numa visão ambiciosa: criar a plataforma de gestão
+                  académica que todos nós gostaríamos de ter desde o primeiro dia de universidade.
+                  Algo simples, intuitivo e que realmente funciona.
                 </p>
 
                 <p className="text-xl text-gray-600 dark:text-gray-400">
-                  A meta? Estar presente em todas as faculdades portuguesas até 2030. É ambicioso? Sim. \n                  É possível? Acreditamos que sim. E estamos a trabalhar todos os dias para tornar esta \n                  visão realidade.
+                  A meta? Estar presente em todas as faculdades portuguesas até 2030. É ambicioso? Sim.
+                  É possível? Acreditamos que sim. E estamos a trabalhar todos os dias para tornar esta
+                  visão realidade.
                 </p>
               </div>
             </div>
@@ -341,10 +350,14 @@ export function AboutPage({ currentPage, onNavigate }: AboutPageProps) {
                     Como Trabalhamos
                   </h2>
                   <p className="text-xl text-gray-600 dark:text-gray-400 mb-6">
-                    Como projeto académico, trabalhamos com paixão e dedicação. Cada membro da equipa \n                    contribui com as suas competências únicas, e todos partilhamos a mesma visão: criar \n                    algo que realmente faça a diferença.
+                    Como projeto académico, trabalhamos com paixão e dedicação. Cada membro da equipa
+                    contribui com as suas competências únicas, e todos partilhamos a mesma visão: criar
+                    algo que realmente faça a diferença.
                   </p>
                   <p className="text-xl text-gray-600 dark:text-gray-400 mb-6">
-                    Organizamos sprints semanais, testamos constantemente com utilizadores reais, e \n                    iteramos rapidamente com base no feedback. Somos ágeis, transparentes e focados \n                    em resolver problemas reais.
+                    Organizamos sprints semanais, testamos constantemente com utilizadores reais, e
+                    iteramos rapidamente com base no feedback. Somos ágeis, transparentes e focados
+                    em resolver problemas reais.
                   </p>
                   <button 
                     onClick={() => onNavigate('careers')}
